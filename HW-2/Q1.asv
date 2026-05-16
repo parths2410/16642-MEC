@@ -1,0 +1,6 @@
+s = tf('s');
+T = (s^2 + 6*s + 100) / (2*s^2 + 22*s + 200);
+step(T);
+sinfo = stepinfo(T);
+
+p = pole
